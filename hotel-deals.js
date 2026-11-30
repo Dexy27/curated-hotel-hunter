@@ -73,14 +73,18 @@ function makeDealCard(deal, status, onFeature = false, compact = false) {
       image.src = url.href;
       image.alt = typeof photo.alt === "string" ? photo.alt : "";
       image.loading = "lazy";
+      const photoLink = document.createElement("a");
+      photoLink.href = url.href;
+      photoLink.setAttribute("aria-label", "View full-size photo: " + (image.alt || deal.title));
+      photoLink.append(image);
       if (typeof photo.caption === "string" && photo.caption.trim()) {
         const figure = document.createElement("figure");
         figure.className = "deal-photo-captioned";
-        figure.append(image);
+        figure.append(photoLink);
         appendText(figure, "figcaption", photo.caption, "small");
         photos.append(figure);
       } else {
-        photos.append(image);
+        photos.append(photoLink);
       }
     }
 
