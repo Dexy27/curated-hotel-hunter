@@ -452,15 +452,15 @@
     {
       "title": "Ao Prao Resort Koh Samet",
       "location": "May 2027 · Koh Samet, Thailand",
-      "price": "€1,167 total for 2 adults · 7 nights",
-      "description": "6–13 May 2027 · Deluxe Hillside Room · Breakfast included · Non-refundable · Pay online.",
-      "priceNote": "The €1,167 Booking.com Saver rate includes taxes and fees. The hillside location may not suit families with young children or guests with limited mobility. Price and availability may change. Confirm resort transfer costs before booking.",
+      "price": "€1,170 total for 2 adults · 7 nights",
+      "description": "6–13 May 2027 · Deluxe Hillside Room (30 m²) · Breakfast included · Non-refundable · Pay online.",
+      "priceNote": "The €1,170 Booking.com rate includes taxes and fees. The hillside location may not suit families with young children or guests with limited mobility. Price and availability may change. Confirm resort transfer costs before booking.",
       "bookingUrl": "https://www.tkqlhce.com/click-101924313-15734849?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fao-prao-resort.html%3Fcheckin%3D2027-05-06%26checkout%3D2027-05-13%26group_adults%3D2%26group_children%3D0%26no_rooms%3D1%26selected_currency%3DEUR",
       "affiliate": true,
       "discoveryPage": "ao-prao-koh-samet.html",
       "checkIn": "2027-05-06",
       "reviewStartOn": "2026-11-16",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-30",
       "destination": "Thailand",
       "checkOut": "2027-05-13",
       "firsthand": true,
@@ -478,8 +478,12 @@
       "highlightsLabel": "Highlights:",
       "priceDetails": [
         {
+          "lead": "Room upgrade offer: Deluxe Hillside Room for the same price as the Classic Hillside Room.",
+          "detail": "Breakfast included. Non-refundable; pay online."
+        },
+        {
           "lead": "Save €85 (about 7%).",
-          "detail": "Booking.com displayed €1,252 as the reference price."
+          "detail": "Booking.com displayed €1,255 as the reference price."
         }
       ]
     }
