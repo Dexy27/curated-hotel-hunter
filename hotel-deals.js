@@ -182,6 +182,7 @@ function makeDealCard(deal, status, onFeature = false, compact = false) {
     link.dataset.analyticsHotel = deal.title;
     if (compact) link.className = "finds-offer-link";
     else if (hasDiscovery && !onFeature) link.className = "deal-booking-link";
+    link.classList.add("offer-cta");
     if (!onFeature || deal.affiliate === true) link.rel = "sponsored";
     const defaultBookingLabel = deal.affiliate === true || compact ? "View offer" : onFeature ? "Check availability →" : "View hotel →";
     link.textContent = deal.bookingLabel || defaultBookingLabel;
