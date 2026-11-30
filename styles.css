@@ -318,3 +318,30 @@
 }
 
 .visited-badge{display:inline-block;border:1px solid #b98b79;border-radius:3px;padding:3px 8px;margin:4px 0;color:#74594d;background:#faf7f2;font:600 11px/1.5 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;width:fit-content}.personally-visited{scroll-margin-top:140px}
+
+
+/* Consistent, accessible offer calls to action across all hotel cards. */
+.card a.offer-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 48px;
+  max-width: 100%;
+  padding: 12px 24px;
+  margin: 12px 0 8px;
+  background: #a6533e;
+  border: 1px solid #a6533e;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+}
+.card a.offer-cta:hover { background: #84402f; border-color: #84402f; color: #fff; }
+.card a.offer-cta:focus-visible { outline: 3px solid #785546; outline-offset: 3px; }
+@media (max-width: 750px) {
+  .card a.offer-cta { display: flex; width: 100%; }
+}
