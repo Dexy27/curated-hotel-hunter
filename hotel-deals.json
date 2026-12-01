@@ -48,6 +48,26 @@
           "image": "/deal-photos/villa-park-2018-pool.webp",
           "alt": "Palm trees surrounding the pool with the ocean beyond",
           "caption": "The palm-lined pool, 2018."
+        },
+        {
+          "image": "/deal-photos/villa-park-2018-sunset.webp",
+          "alt": "Orange clouds over the setting sun reflected in the lagoon",
+          "caption": "Sunset over the lagoon, 2018."
+        },
+        {
+          "image": "/deal-photos/villa-park-2018-sandbank.webp",
+          "alt": "A white sandbank curving into shallow turquoise water",
+          "caption": "A walk along the sandbank, 2018."
+        },
+        {
+          "image": "/deal-photos/villa-park-2018-villa-deck.webp",
+          "alt": "Two sun loungers on the water villa deck overlooking the lagoon",
+          "caption": "The view from our water villa deck, 2018."
+        },
+        {
+          "image": "/deal-photos/villa-park-2018-beach-swing.webp",
+          "alt": "A hanging chair beneath a palm tree beside the turquoise lagoon",
+          "caption": "A shady seat by the lagoon, 2018."
         }
       ],
       "discoveryPage": "villa-park.html"
