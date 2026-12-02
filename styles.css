@@ -351,6 +351,7 @@
   align-items: start;
   scroll-margin-top: 140px;
 }
+#ella-helea .stay-gallery img { aspect-ratio: auto; object-fit: contain; }
 #ella-helea figure { margin: 0; }
 #ella-helea figure a { display: block; }
 #ella-helea figcaption { margin-top: 6px; color: #6e625b; font-size: 14px; }
