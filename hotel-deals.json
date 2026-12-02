@@ -417,9 +417,8 @@
     {
       "title": "Vilamendhoo Island Resort & Spa",
       "location": "May 2027 · Maldives",
-      "price": "€2,441 for the 7-night hotel stay · 2 adults, full board · seaplane transfer extra",
       "description": "15–22 May 2027 · Adjacent Beachfront Villa with sea view · Full board included.",
-      "priceNote": "Booking.com Partner Offer with free cancellation, including taxes and fees. Price, availability and terms may change. Check the seaplane transfer cost separately.",
+      "priceNote": "Check the meal plan, cancellation terms and seaplane transfer cost before booking.",
       "discoveryPage": "vilamendhoo.html",
       "checkIn": "2027-05-15",
       "reviewStartOn": "2026-11-11",
@@ -439,7 +438,8 @@
         "House reef snorkeling"
       ],
       "highlightsLabel": "Recommended for:",
-      "cancellationCutoff": "2027-05-12"
+      "bookingLabel": "Check availability",
+      "bookingNote": "Genius tip: Sign in to Booking.com to see whether member rates are available for this stay."
     },
     {
       "title": "Riu Jambo Zanzibar",
