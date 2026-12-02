@@ -385,23 +385,31 @@
     {
       "title": "KC Grande Resort Koh Chang",
       "location": "Easter week · Koh Chang, Thailand",
-      "price": "€1,110 total for 2 adults · 7 nights",
+      "price": "€1,046 total for 2 adults · 7 nights",
       "description": "24–31 March 2027 · Ocean View Deluxe-Hillside room (45 m²) with a balcony and sea view. Breakfast included.",
-      "priceNote": "Booking.com prices checked on 25 November 2026. Price, availability and terms may change.",
+      "priceNote": "Booking.com rates checked on 2 December 2026. All totals include taxes and fees. Prices, availability and terms may change.",
       "bookingUrl": "https://www.jdoqocy.com/click-101924313-15734849?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fth%2Fkc-grande-resort-spa.en-gb.html%3Fcheckin%3D2027-03-24%26checkout%3D2027-03-31%26group_adults%3D2%26no_rooms%3D1%26group_children%3D0%26selected_currency%3DEUR",
       "checkIn": "2027-03-24",
       "reviewStartOn": "2026-11-11",
-      "lastVerified": "2026-11-25",
+      "lastVerified": "2026-12-02",
       "destination": "Thailand",
       "checkOut": "2027-03-31",
       "priceDetails": [
         {
-          "lead": "Saver rate · €1,110",
-          "detail": "Non-refundable. Pay the property before arrival. Breakfast, taxes and fees included."
+          "lead": "€1,046 · Booking.com Partner Offer with breakfast.",
+          "detail": "Non-refundable. Pay in advance. No booking modifications."
         },
         {
-          "lead": "Flexible alternative · €1,243",
-          "detail": "Same ocean-view room with breakfast, taxes and fees included. Free cancellation before 10 March 2027. Pay the property before arrival."
+          "lead": "€1,119 · Non-refundable rate with breakfast.",
+          "detail": "Pay the property before arrival."
+        },
+        {
+          "lead": "€1,254 · Breakfast rate with free cancellation.",
+          "detail": "Free cancellation before 10 March 2027. Pay the property before arrival."
+        },
+        {
+          "lead": "€2,030 · All-inclusive rate with free cancellation.",
+          "detail": "Free cancellation before 10 March 2027. Check payment terms on Booking.com."
         }
       ],
       "affiliate": true
