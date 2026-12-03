@@ -360,3 +360,9 @@
 @media (max-width: 750px) {
   #ella-helea { grid-template-columns: minmax(0, 1fr); scroll-margin-top: 230px; }
 }
+
+.offer-intro { max-width: 46rem; padding-bottom: 2rem; }
+.offer-intro .btn { background: #80513f; }
+#current-offers { scroll-margin-top: 9rem; }
+.home-offers { grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+.destination-link { display: inline-block; margin: .75rem; }

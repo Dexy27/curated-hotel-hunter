@@ -168,14 +168,6 @@ function makeDealCard(deal, status, onFeature = false, compact = false) {
     appendText(details, "p", deal.valueNote);
   }
 
-  if (hasDiscovery && !onFeature) {
-    const link = document.createElement("a");
-    link.href = discoveryPage;
-    link.dataset.analyticsHotel = deal.title;
-    link.textContent = compact && hotelFindsOrder(deal) === 0 ? "Read about the stay" : "Read discovery →";
-    card.append(link);
-  }
-
   const bookingUrl = typeof deal.bookingUrl === "string" ? parseUrl(deal.bookingUrl) : null;
   if (bookingUrl?.protocol === "https:") {
     if (deal.affiliate === true) {
@@ -210,6 +202,15 @@ function makeDealCard(deal, status, onFeature = false, compact = false) {
     }
   }
 
+  if (hasDiscovery && !onFeature) {
+    const link = document.createElement("a");
+    link.href = discoveryPage;
+    link.dataset.analyticsHotel = deal.title;
+    link.textContent = compact && hotelFindsOrder(deal) === 0 ? "Read about the stay" : "Read discovery →";
+    if (compact) details.append(link);
+    else card.append(link);
+  }
+
   if (compact && details.firstChild) {
     details.className = "finds-details";
     const summary = document.createElement("summary");
@@ -233,7 +234,16 @@ const monthLabels = new Intl.DateTimeFormat("en-GB", {
   month: "long", year: "numeric", timeZone: "UTC",
 });
 const pageSize = 12;
-const featuredOfferIds = ["iberostar-selection-zanzibar", "iberostar-waves-punta-cana", "kantary-bay-hotel-phuket"];
+const featuredOfferIds = ["kantary-bay-hotel-phuket", "riu-jambo-zanzibar", "villa-park-sun-island-resort"];
+
+function selectFeaturedOffers(entries) {
+  const bookable = entries.filter(({ deal, status }) =>
+    !status.historical && deal.affiliate === true && deal.price && deal.checkIn && deal.checkOut &&
+    parseUrl(deal.bookingUrl)?.protocol === "https:"
+  );
+  const preferred = featuredOfferIds.map(id => bookable.find(({ deal }) => dealId(deal.title) === id));
+  return [...new Set([...preferred.filter(Boolean), ...bookable])].slice(0, 3);
+}
 
 function parseDate(value) {
   if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return null;
@@ -297,9 +307,7 @@ function renderHotelFinds(deals, visibleDeals) {
   const months = [...new Set(entries.flatMap(entry => entry.months))].sort();
   for (const name of destinations) destination.add(new Option(name, name));
   for (const value of months) month.add(new Option(monthLabels.format(new Date(value + "-01")), value));
-  const featuredOffers = featuredOfferIds.map(id => entries.find(entry => (
-    entry.id === id && !entry.status.historical && entry.deal.price
-  ))).filter(Boolean);
+  const featuredOffers = selectFeaturedOffers(visibleDeals);
 
   const url = new URL(window.location.href);
   const initialTarget = entries.find(entry => entry.id === url.hash.slice(1));
@@ -420,6 +428,13 @@ async function renderOffers() {
     ));
   }
 
+  const homeOffers = document.querySelector("[data-home-offers]");
+  if (homeOffers) {
+    const featured = selectFeaturedOffers(visibleDeals);
+    homeOffers.replaceChildren(...featured.map(({ deal, status }) => makeDealCard(deal, status, false, true)));
+    if (!featured.length) document.querySelector("[data-home-message]").textContent = "We are looking for our next hotel offers.";
+  }
+
   const featureSections = [...document.querySelectorAll("[data-feature-offer]")];
   if (hotelFinds) renderHotelFinds(deals, visibleDeals);
 
@@ -434,6 +449,8 @@ async function renderOffers() {
 }
 
 renderOffers().catch(error => {
+  const message = document.querySelector("[data-home-message]");
+  if (message) message.textContent = "Offers could not be loaded. Please refresh to try again.";
   console.warn("Unable to load hotel deals.", error);
   const status = hotelFinds?.querySelector("[data-finds-count]");
   if (status) status.textContent = "Hotel finds could not be loaded. Please refresh to try again.";
