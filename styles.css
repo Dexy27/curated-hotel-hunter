@@ -54,6 +54,10 @@
   height: auto;
   aspect-ratio: 4 / 3;
 }
+.stay-gallery .stay-photo-full img {
+  aspect-ratio: auto;
+  object-fit: contain;
+}
 .stay-gallery figure:last-child {
   grid-column: 1 / -1;
 }
