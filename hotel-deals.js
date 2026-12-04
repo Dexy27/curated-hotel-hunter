@@ -236,7 +236,7 @@ const monthLabels = new Intl.DateTimeFormat("en-GB", {
   month: "long", year: "numeric", timeZone: "UTC",
 });
 const pageSize = 12;
-const featuredOfferIds = ["kantary-bay-hotel-phuket", "riu-jambo-zanzibar", "riu-dubai-beach-resort"];
+const featuredOfferIds = ["riu-dubai-beach-resort", "kantary-bay-hotel-phuket", "riu-jambo-zanzibar"];
 
 function selectFeaturedOffers(entries) {
   return featuredOfferIds.map(id => entries.find(({ deal, status }) => (

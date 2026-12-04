@@ -76,7 +76,7 @@
       "title": "Riu Dubai Beach Resort",
       "location": "May Day holiday in Dubai",
       "destination": "Dubai",
-      "price": "€2,242 total for 2 adults · 7 nights",
+      "price": "€2,039 total for 2 adults · 7 nights",
       "description": "30 April–7 May 2027 · Double Room with Partial Sea View · All-inclusive.",
       "checkIn": "2027-04-30",
       "checkOut": "2027-05-07",
@@ -84,12 +84,12 @@
       "noPrepayment": true,
       "priceDetails": [
         {
-          "lead": "€2,242 flexible Black Friday rate.",
-          "detail": "Free cancellation before 28 April 2027. No prepayment needed. Pay at the property."
+          "lead": "€2,039 flexible rate.",
+          "detail": "All-inclusive in a Double Room with Partial Sea View."
         },
         {
-          "lead": "€2,103 non-refundable alternative.",
-          "detail": "Pay online and save €139 for the same room and all-inclusive stay."
+          "lead": "€1,913 non-refundable alternative.",
+          "detail": "Pay online and save €126 for the same room and all-inclusive stay."
         }
       ],
       "priceNote": "Both totals include taxes and fees. Prices and availability may change.",
@@ -104,13 +104,15 @@
         }
       ],
       "highlights": [
+        "May Day week: all-inclusive, partial sea view and free cancellation.",
         "Family-friendly resort",
         "Private beach",
         "Quiet holiday in a secluded setting, with little within walking distance."
       ],
       "highlightsLabel": "Highlights:",
       "reviewStartOn": "2026-11-21",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-04",
+      "promoted": true,
       "affiliate": true
     },
     {
