@@ -243,8 +243,8 @@ const featuredOfferIds = [
   "riu-jambo-zanzibar",
 ];
 
-function selectFeaturedOffers(entries) {
-  return featuredOfferIds.map(id => entries.find(({ deal, status }) => (
+function selectFeaturedOffers(entries, offerIds = featuredOfferIds) {
+  return offerIds.map(id => entries.find(({ deal, status }) => (
     dealId(deal.title) === id && !status.historical && deal.price
   ))).filter(Boolean);
 }
@@ -311,7 +311,11 @@ function renderHotelFinds(deals, visibleDeals) {
   const months = [...new Set(entries.flatMap(entry => entry.months))].sort();
   for (const name of destinations) destination.add(new Option(name, name));
   for (const value of months) month.add(new Option(monthLabels.format(new Date(value + "-01")), value));
-  const featuredOffers = selectFeaturedOffers(entries);
+  const featuredOffers = selectFeaturedOffers(entries, [
+    ...featuredOfferIds,
+    "cura-ao-avila-beach-hotel",
+    "kc-grande-resort-koh-chang",
+  ]);
 
   const url = new URL(window.location.href);
   const initialTarget = entries.find(entry => entry.id === url.hash.slice(1));
