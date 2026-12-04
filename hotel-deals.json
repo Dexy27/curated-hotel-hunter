@@ -420,23 +420,32 @@
       "title": "Vilamendhoo Island Resort & Spa",
       "location": "May 2027 · Maldives",
       "price": "€2,758 full board for 2 adults · 7 nights · Booking.com members only",
-      "description": "15–22 May 2027 · Adjacent Beachfront Villa with sea view.",
+      "description": "15–22 May 2027 · Choose an Adjacent Beachfront Villa or an 85 m² Romantic Ocean Villa with a spa tub.",
       "priceDetails": [
         {
-          "lead": "€2,758 full board.",
+          "lead": "Adjacent Beachfront Villa · €2,758 full board.",
           "detail": "Breakfast, lunch and dinner included."
         },
         {
-          "lead": "€3,905 all-inclusive.",
+          "lead": "Adjacent Beachfront Villa · €3,905 all-inclusive.",
+          "detail": "Same villa and dates, €1,147 more for two."
+        },
+        {
+          "lead": "Romantic Ocean Villa · €4,028 full board.",
+          "detail": "Breakfast, lunch and dinner included."
+        },
+        {
+          "lead": "Romantic Ocean Villa · €5,175 all-inclusive.",
           "detail": "Same villa and dates, €1,147 more for two."
         }
       ],
-      "priceNote": "Both totals include taxes and fees. Pay nothing until 10 May 2027. Confirm whether seaplane transfers are included before booking.",
+      "priceNote": "All rates include taxes and fees. Pay nothing until 10 May 2027. Confirm whether seaplane transfers are included before booking.",
       "discoveryPage": "vilamendhoo.html",
       "checkIn": "2027-05-15",
       "cancellationCutoff": "2027-05-12",
       "reviewStartOn": "2026-11-11",
       "lastVerified": "2026-12-04",
+      "promoted": true,
       "affiliate": true,
       "bookingUrl": "https://www.kqzyfj.com/click-101924313-15734849?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmv%2Fvilamendhoo-island-resort-amp-spa.html%3Fcheckin%3D2027-05-15%26checkout%3D2027-05-22%26group_adults%3D2%26group_children%3D0%26no_rooms%3D1",
       "destination": "Maldives",
@@ -449,9 +458,10 @@
         }
       ],
       "highlights": [
+        "Romantic Ocean Villa with a spa tub: €4,028 full board for two.",
         "House reef snorkeling"
       ],
-      "highlightsLabel": "Recommended for:",
+      "highlightsLabel": "Highlights:",
       "bookingLabel": "Check availability",
       "bookingNote": "Sign in to Booking.com to access these members-only rates. Prices and availability may change."
     },
