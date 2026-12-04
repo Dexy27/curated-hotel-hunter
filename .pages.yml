@@ -77,7 +77,7 @@ content:
               format: yyyy-MM-dd
           - name: bookingCutoff
             label: First day to hide the offer
-            description: "Optional. Use this if the booking window closes before check-in."
+            description: "Optional. Enter the day after the advertised book-by date. For a promotion bookable through 16 December, enter 17 December. The offer is hidden when this date begins in Madrid."
             type: date
             default: ""
             options:

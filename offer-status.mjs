@@ -38,6 +38,7 @@ function addDays(value, days) {
 export function offerStatus(deal, today = todayInMadrid()) {
   const checkIn = dateOnly(deal.checkIn);
   const bookingCutoff = dateOnly(deal.bookingCutoff);
+  const bookBy = bookingCutoff ? addDays(bookingCutoff, -1) : "";
   const expiresOn = [checkIn, bookingCutoff].filter(Boolean).sort()[0] ?? "";
   const lastVerified = dateOnly(deal.lastVerified);
   const reviewStartOn = dateOnly(deal.reviewStartOn);
@@ -71,7 +72,7 @@ export function offerStatus(deal, today = todayInMadrid()) {
     if (expiresOn && daysBetween(today, expiresOn) <= 7) review.push("Expires within 7 days");
   }
 
-  return { historical, retired, expired, expiresOn, lastVerified, cancellationCutoff, showCancellation, weeklyCheckOn, review };
+  return { historical, retired, expired, expiresOn, bookBy, lastVerified, cancellationCutoff, showCancellation, weeklyCheckOn, review };
 }
 
 export async function loadDeals() {

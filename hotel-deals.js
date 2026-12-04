@@ -108,6 +108,9 @@ function makeDealCard(deal, status, onFeature = false, compact = false) {
     appendText(card, "p", deal.description, "deal-description");
   }
   appendText(card, "div", deal.price, "price");
+  if (!status.historical && status.bookBy) {
+    appendText(card, "p", `Book by ${displayDate(status.bookBy)}`, "small");
+  }
   if (deal.price && status.lastVerified) {
     appendText(card, "p", `Price seen on ${displayDate(status.lastVerified)}`, "small");
   }
@@ -235,6 +238,12 @@ const monthLabels = new Intl.DateTimeFormat("en-GB", {
 const pageSize = 12;
 const featuredOfferIds = ["kantary-bay-hotel-phuket", "riu-jambo-zanzibar", "riu-dubai-beach-resort"];
 
+function selectFeaturedOffers(entries) {
+  return featuredOfferIds.map(id => entries.find(({ deal, status }) => (
+    dealId(deal.title) === id && !status.historical && deal.price
+  ))).filter(Boolean);
+}
+
 function parseDate(value) {
   if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return null;
   const date = new Date(value);
@@ -297,9 +306,7 @@ function renderHotelFinds(deals, visibleDeals) {
   const months = [...new Set(entries.flatMap(entry => entry.months))].sort();
   for (const name of destinations) destination.add(new Option(name, name));
   for (const value of months) month.add(new Option(monthLabels.format(new Date(value + "-01")), value));
-  const featuredOffers = featuredOfferIds.map(id => entries.find(entry => (
-    entry.id === id && !entry.status.historical && entry.deal.price
-  ))).filter(Boolean);
+  const featuredOffers = selectFeaturedOffers(entries);
 
   const url = new URL(window.location.href);
   const initialTarget = entries.find(entry => entry.id === url.hash.slice(1));
@@ -422,6 +429,18 @@ async function renderOffers() {
 
   const featureSections = [...document.querySelectorAll("[data-feature-offer]")];
   if (hotelFinds) renderHotelFinds(deals, visibleDeals);
+
+  const homeOffers = document.querySelector("[data-home-offers]");
+  if (homeOffers) {
+    const cards = selectFeaturedOffers(visibleDeals)
+      .filter(({ deal }) => typeof deal.bookingUrl === "string" && parseUrl(deal.bookingUrl)?.protocol === "https:")
+      .map(({ deal, status }) => makeDealCard({ ...deal, bookingLabel: "View offer" }, status, false, true));
+
+    if (cards.length) {
+      homeOffers.querySelector("[data-home-offer-cards]").replaceChildren(...cards);
+      homeOffers.hidden = false;
+    }
+  }
 
   for (const section of featureSections) {
     const offer = visibleDeals.find(({ deal, status }) => (
