@@ -2,8 +2,8 @@
 .deal-photo {
   display: block;
   width: 100%;
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
+  height: auto;
+  object-fit: contain;
   border-radius: 4px;
   margin: 12px 0;
 }
@@ -31,13 +31,9 @@
 .stay-feature figure img {
   display: block;
   width: 100%;
-  border-radius: 4px;
-  object-fit: cover;
-}
-.stay-intro img {
   height: auto;
-  aspect-ratio: 3 / 2;
-  object-position: center 64%;
+  border-radius: 4px;
+  object-fit: contain;
 }
 .stay-feature figcaption,
 .stay-source {
@@ -50,19 +46,8 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 26px 20px;
 }
-.stay-gallery img {
-  height: auto;
-  aspect-ratio: 4 / 3;
-}
-.stay-gallery .stay-photo-full img {
-  aspect-ratio: auto;
-  object-fit: contain;
-}
 .stay-gallery figure:last-child {
   grid-column: 1 / -1;
-}
-.stay-gallery figure:last-child img {
-  aspect-ratio: 2 / 1;
 }
 .stay-details {
   max-width: 720px;
@@ -77,9 +62,6 @@
   }
   .stay-intro figure {
     width: min(100%, 190px);
-  }
-  .stay-gallery figure:last-child img {
-    aspect-ratio: 4 / 3;
   }
 }
 
@@ -106,9 +88,7 @@
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-  object-position: center 64%;
+  object-fit: contain;
   border-radius: 3px;
 }
 .featured-stay h2 {
@@ -175,9 +155,6 @@
   .featured-stay-with-offer {
     grid-template-columns: minmax(0, 1fr);
   }
-  .featured-stay-with-offer img {
-    aspect-ratio: 16 / 9;
-  }
 }
 
 .stay-recommendation {
@@ -191,11 +168,6 @@
 .punta-cana-gallery .punta-cana-sunset {
   width: min(100%, 420px);
 }
-.stay-gallery.punta-cana-gallery figure img {
-  aspect-ratio: auto;
-  object-fit: contain;
-}
-
 .deal-banner {
   display: block;
   width: fit-content;
@@ -255,7 +227,13 @@
 .finds-card { padding: 20px; scroll-margin-top: 130px; }
 .finds-card h3 { margin: 5px 0 12px; }
 .finds-card .price { font-size: clamp(22px, 4vw, 27px); }
-.finds-card > a > .deal-photo, .finds-card > .deal-photo-captioned .deal-photo { max-height: 220px; }
+.finds-card > a > .deal-photo,
+.finds-card > .deal-photo-captioned .deal-photo {
+  width: auto;
+  max-width: 100%;
+  max-height: 220px;
+  margin-inline: auto;
+}
 .finds-card > .deal-banner img { max-height: 190px; width: auto; object-fit: contain; }
 .finds-dates, .finds-highlight { margin-bottom: 8px; }
 .finds-highlight { font-weight: 600; }
@@ -355,7 +333,6 @@
   align-items: start;
   scroll-margin-top: 140px;
 }
-#ella-helea .stay-gallery img { aspect-ratio: auto; object-fit: contain; }
 #ella-helea figure { margin: 0; }
 #ella-helea figure a { display: block; }
 #ella-helea figcaption { margin-top: 6px; color: #6e625b; font-size: 14px; }
