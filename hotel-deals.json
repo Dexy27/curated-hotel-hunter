@@ -221,16 +221,16 @@
       "description": "12–19 June 2027 · Ocean Pool Villa · Advance Purchase with Half Board.",
       "priceDetails": [
         {
-          "lead": "JOALI’s checkout showed US$14,477.17 on 26 November 2026.",
-          "detail": "The villa was US$11,118.24 plus US$3,358.93 in taxes and fees."
+          "lead": "JOALI direct · US$14,477.17 with half board.",
+          "detail": "Total for two, including taxes and fees. Direct price rechecked on 4 December 2026."
         },
         {
           "lead": "JOALI’s previously checked payment terms required a 25% deposit,",
           "detail": "with the balance due 30 days before arrival."
         },
         {
-          "lead": "Booking.com comparison from 19 November 2026:",
-          "detail": "€20,857 including taxes and charges for the same villa, dates and half board for two. That rate was non-refundable, with rescheduling available."
+          "lead": "Booking.com Partner Offer · €17,112 with breakfast.",
+          "detail": "Same villa, dates and occupancy, including taxes and fees. Seen on 4 December 2026. Free cancellation before 13 May 2027, advance payment required, and no modifications."
         }
       ],
       "priceNote": "Euro estimate based on the 25 November 2026 ECB reference rate (€1 = US$1.0935). Prices and availability may change.",
@@ -249,7 +249,7 @@
       "checkIn": "2027-06-12",
       "cancellationCutoff": "2027-05-13",
       "reviewStartOn": "2026-11-19",
-      "lastVerified": "2026-11-26",
+      "lastVerified": "2026-12-04",
       "destination": "Maldives",
       "checkOut": "2027-06-19"
     },
