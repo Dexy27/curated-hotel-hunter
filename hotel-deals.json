@@ -360,22 +360,21 @@
     {
       "title": "Riu Palace Mauritius",
       "location": "May Day holiday · Mauritius",
-      "price": "€3,707 total for 2 adults · 10 nights",
+      "price": "€3,899 total for 2 adults · 10 nights",
       "description": "25 April – 5 May 2027 · Junior Suite (33 m²) with balcony · Adults-only, all-inclusive beachfront resort in Le Morne. Late April and May are a good shoulder-season window for fewer crowds and better hotel rates.",
-      "priceNote": "Booking.com Black Friday Deal. The €3,707 rate includes taxes and fees. Price, availability and terms may change.",
+      "priceNote": "Booking.com rate checked on 7 December 2026. Includes taxes and fees. Price, availability and terms may change.",
       "bookingUrl": "https://www.dpbolvw.net/click-101924313-15734849?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmu%2Friu-palace-mauritius-all-inclusive-adults-only.html%3Fcheckin%3D2027-04-25%26checkout%3D2027-05-05%26group_adults%3D2%26group_children%3D0%26no_rooms%3D1",
       "affiliate": true,
       "checkIn": "2027-04-25",
       "reviewStartOn": "2026-11-09",
-      "lastVerified": "2026-11-30",
+      "lastVerified": "2026-12-07",
       "cancellationCutoff": "2027-04-23",
       "destination": "Mauritius",
       "checkOut": "2027-05-05",
       "noPrepayment": true,
       "priceDetails": [
         {
-          "lead": "30% off the displayed reference price.",
-          "detail": "Black Friday rate shown on Booking.com. Free cancellation before 23 April 2027. No prepayment needed; pay at the property."
+          "lead": "30% off the €5,544 reference price shown on Booking.com."
         }
       ]
     },
