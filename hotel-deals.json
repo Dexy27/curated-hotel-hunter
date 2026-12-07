@@ -1,6 +1,39 @@
 {
   "deals": [
     {
+      "title": "Berjaya Praslin Resort",
+      "location": "Côte d’Or Beach · Praslin, Seychelles",
+      "destination": "Seychelles",
+      "price": "€1,779 for 2 adults · 7 nights · Breakfast included",
+      "description": "25 April–2 May 2027 · Deluxe Double or Twin Room · Anse Volbert Village.",
+      "priceDetails": [
+        {
+          "lead": "€1,779 with breakfast.",
+          "detail": "Non-refundable. Booking.com lists flexible rescheduling."
+        },
+        {
+          "lead": "€2,079 with breakfast.",
+          "detail": "Free cancellation before 18 April 2027 (€300 more for the week)."
+        },
+        {
+          "lead": "€2,544 with breakfast and dinner.",
+          "detail": "Non-refundable. Booking.com lists flexible rescheduling."
+        }
+      ],
+      "priceNote": "Booking.com prices checked 7 December 2026. All three totals include taxes and fees and one parking space. Payment is due to the property before arrival.",
+      "highlightsLabel": "From my visit to Praslin",
+      "highlights": [
+        "I visited Côte d’Or Beach on my trip to Praslin and would happily recommend it. It’s the reason this hotel caught my eye."
+      ],
+      "bookingUrl": "https://www.kqzyfj.com/click-101924313-15734849?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fsc%2Fberjaya-praslin-resort.html%3Fcheckin%3D2027-04-25%26checkout%3D2027-05-02%26group_adults%3D2%26group_children%3D0%26no_rooms%3D1%26selected_currency%3DEUR",
+      "affiliate": true,
+      "firsthand": false,
+      "checkIn": "2027-04-25",
+      "checkOut": "2027-05-02",
+      "reviewStartOn": "2026-12-07",
+      "lastVerified": "2026-12-07"
+    },
+    {
       "title": "Villa Park Sun Island Resort",
       "location": "May Day week · Maldives",
       "destination": "Maldives",
