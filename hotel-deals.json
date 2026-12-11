@@ -265,12 +265,12 @@
     {
       "title": "JOALI BEING",
       "location": "Raa Atoll, Maldives",
-      "price": "US$14,477.17 (approx. €13,239) · 7 nights for 2 adults, half board · seaplane transfers extra",
-      "description": "12–19 June 2027 · Ocean Pool Villa · Advance Purchase with Half Board.",
+      "price": "€13,322.22 displayed total · 7 nights for 2 adults · seaplane transfers extra",
+      "description": "12–19 June 2027 · Ocean Pool Villa · Advance Purchase Offer.",
       "priceDetails": [
         {
-          "lead": "JOALI direct · US$14,477.17 with half board.",
-          "detail": "Total for two, including taxes and fees. Direct price rechecked on 4 December 2026."
+          "lead": "JOALI direct · €13,322.22 displayed total.",
+          "detail": "€10,231.26 for the villa plus €3,090.96 in taxes and fees. Checked on 11 December 2026. The 4 December quote included half board. The 11 December cart does not specify the meal plan."
         },
         {
           "lead": "JOALI’s previously checked payment terms required a 25% deposit,",
@@ -281,9 +281,9 @@
           "detail": "Same villa, dates and occupancy, including taxes and fees. Seen on 4 December 2026. Free cancellation before 13 May 2027, advance payment required, and no modifications."
         }
       ],
-      "priceNote": "Euro estimate based on the 25 November 2026 ECB reference rate (€1 = US$1.0935). Prices and availability may change.",
+      "priceNote": "JOALI shows euros for display purposes only. Seaplane transfers are extra. Prices and availability may change.",
       "highlights": [
-        "Book direct with JOALI for about €3,900 less than the Booking.com rate shown, with breakfast and dinner included.",
+        "JOALI’s 11 December cart total was €3,789.78 below the Booking.com breakfast rate recorded on 4 December.",
         "Overwater villa with a private pool"
       ],
       "bookingUrl": "https://tidd.ly/48oyBk2",
@@ -297,7 +297,7 @@
       "checkIn": "2027-06-12",
       "cancellationCutoff": "2027-05-13",
       "reviewStartOn": "2026-11-19",
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-11",
       "destination": "Maldives",
       "checkOut": "2027-06-19"
     },
