@@ -474,20 +474,20 @@
           "detail": "Same villa and dates, €1,228 more for two."
         },
         {
-          "lead": "Romantic Ocean Villa · €4,028 full board.",
+          "lead": "Romantic Ocean Villa · €4,301 full board.",
           "detail": "Breakfast, lunch and dinner included."
         },
         {
-          "lead": "Romantic Ocean Villa · €5,175 all-inclusive.",
-          "detail": "Same villa and dates, €1,147 more for two."
+          "lead": "Romantic Ocean Villa · €5,529 all-inclusive.",
+          "detail": "Same villa and dates, €1,228 more for two."
         }
       ],
-      "priceNote": "All rates include taxes and fees. Seaplane transfers are charged separately. Both Adjacent Beachfront Villa rates were checked on 11 December 2026 and include free cancellation before 12 May 2027, with payment at the property. Romantic Ocean Villa rates were last checked on 4 December 2026.",
+      "priceNote": "All four rates include taxes and fees. Seaplane transfers are charged separately. Free cancellation before 12 May 2027. Pay at the property.",
       "discoveryPage": "vilamendhoo.html",
       "checkIn": "2027-05-15",
       "cancellationCutoff": "2027-05-12",
       "reviewStartOn": "2026-11-11",
-      "lastVerified": "2026-12-04",
+      "lastVerified": "2026-12-11",
       "promoted": true,
       "affiliate": true,
       "bookingUrl": "https://www.kqzyfj.com/click-101924313-15734849?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fmv%2Fvilamendhoo-island-resort-amp-spa.html%3Fcheckin%3D2027-05-15%26checkout%3D2027-05-22%26group_adults%3D2%26group_children%3D0%26no_rooms%3D1",
@@ -501,12 +501,13 @@
         }
       ],
       "highlights": [
-        "Romantic Ocean Villa with a spa tub: €4,028 full board for two.",
+        "Romantic Ocean Villa with a spa tub: €4,301 full board for two.",
         "House reef snorkeling"
       ],
       "highlightsLabel": "Highlights:",
       "bookingLabel": "Check availability",
-      "bookingNote": "Sign in to Booking.com to access these members-only rates. Prices and availability may change."
+      "bookingNote": "Sign in to Booking.com to access these members-only rates. Prices and availability may change.",
+      "noPrepayment": true
     },
     {
       "title": "Riu Jambo Zanzibar",
