@@ -237,10 +237,10 @@ const monthLabels = new Intl.DateTimeFormat("en-GB", {
 });
 const pageSize = 12;
 const featuredOfferIds = [
-  "riu-dubai-beach-resort",
   "vilamendhoo-island-resort-spa",
   "kantary-bay-hotel-phuket",
   "riu-jambo-zanzibar",
+  "riu-dubai-beach-resort",
 ];
 
 function selectFeaturedOffers(entries, offerIds = featuredOfferIds) {
@@ -296,8 +296,14 @@ function renderHotelFinds(deals, visibleDeals) {
     },
     status: { historical: true },
   }));
+  const displayPriority = deal => {
+    const id = dealId(deal.title);
+    if (id === "vilamendhoo-island-resort-spa") return -1;
+    if (id === "riu-dubai-beach-resort") return 3;
+    return hotelFindsOrder(deal);
+  };
   const entries = [...visibleDeals, ...archives]
-    .sort((a, b) => hotelFindsOrder(a.deal) - hotelFindsOrder(b.deal) ||
+    .sort((a, b) => displayPriority(a.deal) - displayPriority(b.deal) ||
       Number(b.deal.firsthand === true) - Number(a.deal.firsthand === true))
     .map(entry => ({
       ...entry,
