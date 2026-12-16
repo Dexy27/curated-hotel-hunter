@@ -1,6 +1,37 @@
 {
   "deals": [
     {
+      "title": "Ella Alkyna, Ultra All-Inclusive Resort",
+      "location": "Agios Gordios · Corfu, Greece",
+      "destination": "Greece",
+      "price": "€3,083 for 2 adults · 7 nights · All-inclusive",
+      "description": "12–19 September 2027 · Deluxe Room with Sea View · 21 m² with furnished balcony and king bed.",
+      "priceDetails": [
+        {
+          "lead": "€3,083 · Semi-flexible + all-inclusive",
+          "detail": "Non-refundable, pay online. Booking.com lists flexible rescheduling. One parking space included."
+        },
+        {
+          "lead": "€3,414 · Flexible + all-inclusive",
+          "detail": "Free cancellation before 29 August 2027. Pay nothing until 27 August 2027. One parking space included."
+        }
+      ],
+      "priceNote": "Booking.com prices checked 16 December 2026. Totals include taxes and fees. Prices and availability may change.",
+      "highlightsLabel": "From my stay",
+      "highlights": [
+        "Beautiful hillside setting overlooking the bay.",
+        "Large private beach and good food.",
+        "The road is steep and golf cart availability can be inconsistent. Room locations may vary."
+      ],
+      "bookingUrl": "https://www.booking.com/hotel/gr/alkyna-lifestyle-beach-resort.html?checkin=2027-09-12&checkout=2027-09-19&group_adults=2&group_children=0&no_rooms=1&selected_currency=EUR",
+      "affiliate": false,
+      "firsthand": true,
+      "checkIn": "2027-09-12",
+      "checkOut": "2027-09-19",
+      "reviewStartOn": "2026-12-16",
+      "lastVerified": "2026-12-16"
+    },
+    {
       "title": "Berjaya Praslin Resort",
       "location": "Côte d’Or Beach · Praslin, Seychelles",
       "destination": "Seychelles",
