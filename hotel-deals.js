@@ -318,9 +318,10 @@ function renderHotelFinds(deals, visibleDeals) {
   for (const name of destinations) destination.add(new Option(name, name));
   for (const value of months) month.add(new Option(monthLabels.format(new Date(value + "-01")), value));
   const featuredOffers = selectFeaturedOffers(entries, [
-    ...featuredOfferIds,
+    ...featuredOfferIds.filter(id => id !== "riu-dubai-beach-resort"),
     "cura-ao-avila-beach-hotel",
     "kc-grande-resort-koh-chang",
+    "riu-dubai-beach-resort",
   ]);
 
   const url = new URL(window.location.href);
