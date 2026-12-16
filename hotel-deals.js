@@ -191,8 +191,9 @@ function makeDealCard(deal, status, onFeature = false, compact = false) {
     else if (hasDiscovery && !onFeature) link.className = "deal-booking-link";
     link.classList.add("offer-cta");
     if (!onFeature || deal.affiliate === true) link.rel = "sponsored";
+    const isBooking = decodeURIComponent(bookingUrl.href).toLowerCase().includes("booking.com/");
     const defaultBookingLabel = deal.affiliate === true || compact ? "View offer" : onFeature ? "Check availability →" : "View hotel →";
-    link.textContent = deal.bookingLabel || defaultBookingLabel;
+    link.textContent = isBooking ? "Check availability on Booking.com" : deal.bookingLabel || defaultBookingLabel;
     card.append(link);
     appendText(card, "p", deal.bookingNote, "small");
 
