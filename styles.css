@@ -481,3 +481,18 @@
   }
   .home-visited-intro { grid-template-columns: minmax(0, 1fr); }
 }
+
+
+.genius-tip {
+  margin: 18px 0 24px;
+  padding: 16px 20px;
+  border: 1px solid #e1d4c9;
+  border-left: 4px solid #a6533e;
+  border-radius: 6px;
+  background: #fffaf5;
+  scroll-margin-top: 120px;
+}
+.genius-tip strong { color: #75412f; }
+.genius-tip p { margin: 5px 0; }
+.genius-tip a, .home-genius-tip a { text-underline-offset: 3px; }
+.home-genius-tip { color: #75412f; font-size: 15px; }
