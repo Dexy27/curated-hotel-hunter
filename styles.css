@@ -341,3 +341,32 @@
 @media (max-width: 750px) {
   :is(#ella-helea, #ella-alkyna) { grid-template-columns: minmax(0, 1fr); scroll-margin-top: 230px; }
 }
+
+
+/* Personally Visited cards */
+.personally-visited .featured-stay {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: start;
+  gap: clamp(18px, 3vw, 30px);
+  padding: clamp(16px, 3vw, 28px);
+}
+.personally-visited .featured-stay figure {
+  margin: 0;
+  min-width: 0;
+}
+.personally-visited .featured-stay img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+@media (max-width: 750px) {
+  .personally-visited .featured-stay {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  .personally-visited .featured-stay > a {
+    display: block;
+    min-width: 0;
+  }
+}
