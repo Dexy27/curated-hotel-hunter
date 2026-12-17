@@ -38,7 +38,7 @@
       ],
       "bookingUrl": "https://www.kqzyfj.com/click-101924313-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fcy%2Fthe-adams-beach.html%3Fcheckin%3D2027-09-25%26checkout%3D2027-10-02%26group_adults%3D2%26group_children%3D0%26no_rooms%3D1%26selected_currency%3DEUR",
       "affiliate": true,
-      "firsthand": false,
+      "firsthand": true,
       "checkIn": "2027-09-25",
       "checkOut": "2027-10-02",
       "reviewStartOn": "2026-12-17",
