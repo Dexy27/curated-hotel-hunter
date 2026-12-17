@@ -1,6 +1,50 @@
 {
   "deals": [
     {
+      "title": "Adams Beach Hotel",
+      "location": "Ayia Napa · Cyprus",
+      "destination": "Cyprus",
+      "price": "€2,256 for 2 adults · 7 nights · Breakfast",
+      "description": "25 September – 2 October 2027 · Deluxe Sea View Room (16+) · 35 m² with balcony.",
+      "priceDetails": [
+        {
+          "lead": "€2,256 · Semi-flexible + breakfast",
+          "detail": "Non-refundable. Flexible to reschedule if plans change. Pay the property before arrival."
+        },
+        {
+          "lead": "€2,374 · Flexible + breakfast",
+          "detail": "Free cancellation before 22 September 2027. No prepayment needed; pay at the property."
+        }
+      ],
+      "priceNote": "Booking.com prices include taxes and fees and one parking spot. Prices and availability may change.",
+      "highlights": [
+        "Sea-view balcony and a 35 m² room.",
+        "The beach has a sheltered sandy cove with clear turquoise water."
+      ],
+      "photos": [
+        {
+          "image": "/deal-photos/adams-beach-cove.webp",
+          "alt": "Clear turquoise water in the sandy cove in Cyprus",
+          "caption": "The sandy cove by Adams Beach Hotel."
+        },
+        {
+          "image": "/deal-photos/adams-beach-sunbeds.webp",
+          "alt": "Sunbeds and thatched umbrellas overlooking the cove"
+        },
+        {
+          "image": "/deal-photos/adams-beach-shore.webp",
+          "alt": "Beach umbrellas overlooking the sheltered sea"
+        }
+      ],
+      "bookingUrl": "https://www.kqzyfj.com/click-101924313-17370148?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fcy%2Fthe-adams-beach.html%3Fcheckin%3D2027-09-25%26checkout%3D2027-10-02%26group_adults%3D2%26group_children%3D0%26no_rooms%3D1%26selected_currency%3DEUR",
+      "affiliate": true,
+      "firsthand": false,
+      "checkIn": "2027-09-25",
+      "checkOut": "2027-10-02",
+      "reviewStartOn": "2026-12-17",
+      "lastVerified": "2026-12-17"
+    },
+    {
       "title": "Vilamendhoo Island Resort & Spa",
       "location": "May 2027 · Maldives",
       "price": "€2,941 full board for 2 adults · 7 nights · Booking.com members only",
