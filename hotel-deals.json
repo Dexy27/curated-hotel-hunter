@@ -380,25 +380,25 @@
     {
       "title": "JOALI BEING",
       "location": "Raa Atoll, Maldives",
-      "price": "€13,322.22 displayed total · 7 nights for 2 adults, half board · seaplane transfers extra",
+      "price": "US$14,477.17 displayed total · 7 nights for 2 adults · seaplane transfers extra",
       "description": "12–19 June 2027 · Ocean Pool Villa · Advance Purchase Offer with gourmet breakfast and dinner.",
       "priceDetails": [
         {
-          "lead": "JOALI direct · €13,322.22 displayed total.",
-          "detail": "€10,231.26 for the villa plus €3,090.96 in taxes and fees. Includes gourmet breakfast and dinner. Checked on 11 December 2026."
+          "lead": "JOALI direct · US$14,477.17 including taxes and fees.",
+          "detail": "Ocean Pool Villa, Advance Purchase Offer. Displayed average US$2,068.17 per night. Checked 18 December 2026."
         },
         {
-          "lead": "Free cancellation up to 30 days before arrival. A deposit is required.",
-          "detail": "Previously checked payment terms specified a 25% deposit and the balance due 30 days before arrival."
+          "lead": "Advance Purchase Offer.",
+          "detail": "Confirm cancellation and deposit terms before booking."
         },
         {
           "lead": "Booking.com Partner Offer · €17,112 with breakfast.",
-          "detail": "Same villa, dates and occupancy, including taxes and fees. Seen on 4 December 2026. Free cancellation before 13 May 2027, advance payment required, and no modifications."
+          "detail": "Historical comparison from 4 December 2026 for the same dates and villa, including taxes and fees. Free cancellation before 13 May 2027, advance payment required, no modifications."
         }
       ],
-      "priceNote": "JOALI shows euros for display purposes only. Seaplane transfers are extra. Prices and availability may change.",
+      "priceNote": "JOALI direct cart checked 18 December 2026. Seaplane transfers are extra. Prices and availability may change.",
       "highlights": [
-        "JOALI’s 11 December cart total was €3,789.78 below the Booking.com breakfast rate recorded on 4 December.",
+        "Compare the direct advance-purchase rate with the previously recorded Booking.com offer.",
         "Overwater villa with a private pool"
       ],
       "bookingUrl": "https://tidd.ly/48oyBk2",
@@ -412,7 +412,7 @@
       "checkIn": "2027-06-12",
       "cancellationCutoff": "2027-05-13",
       "reviewStartOn": "2026-11-19",
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-18",
       "destination": "Maldives",
       "checkOut": "2027-06-19"
     },
