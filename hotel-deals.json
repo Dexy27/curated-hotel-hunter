@@ -203,7 +203,7 @@
           "detail": "Breakfast, lunch and dinner."
         }
       ],
-      "priceNote": "Booking.com Genius rate checked 12 December 2026. Sign in to see this price. Taxes and fees included. Pay nothing until 16 April 2027. Free cancellation before 18 April 2027. Round-trip transfers cost extra. Previously quoted for two at US$840 by domestic flight and speedboat or US$1,140 by shared seaplane. Confirm transfer costs at checkout.",
+      "priceNote": "Booking.com Genius rate checked 12 December 2026. Genius members-only rate; discounts may vary by account level. Taxes and fees included. Pay nothing until 16 April 2027. Free cancellation before 18 April 2027. Round-trip transfers cost extra. Previously quoted for two at US$840 by domestic flight and speedboat or US$1,140 by shared seaplane. Confirm transfer costs at checkout.",
       "highlights": [
         "Our first Maldives trip, and we were impressed!",
         "Seven nights in a sunset Water Villa. Gorgeous sunsets and well worth the money.",
@@ -276,7 +276,8 @@
           "caption": "The overwater pavilion at dusk, 2018."
         }
       ],
-      "discoveryPage": "villa-park.html"
+      "discoveryPage": "villa-park.html",
+      "bookingNote": "Genius members-only price — free Booking.com account required. Discounts may vary by Genius level."
     },
     {
       "title": "Iberostar Selection Zanzibar",
