@@ -496,3 +496,35 @@
 .genius-tip p { margin: 5px 0; }
 .genius-tip a, .home-genius-tip a { text-underline-offset: 3px; }
 .home-genius-tip { color: #75412f; font-size: 15px; }
+
+
+/* Keep the entire homepage lagoon photograph visible at every screen size. */
+.hero.home-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: clamp(18px, 3vw, 40px);
+  min-height: 0;
+  padding: clamp(22px, 3vw, 40px);
+  background: #283b3c;
+}
+.hero.home-hero::before { content: none; }
+.hero.home-hero .home-hero-photo {
+  position: static;
+  inset: auto;
+  z-index: auto;
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  border-radius: 6px;
+}
+@media (max-width: 750px) {
+  .hero.home-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    align-items: start;
+    padding: 20px;
+  }
+}
