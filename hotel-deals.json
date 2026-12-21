@@ -162,23 +162,19 @@
       "title": "Berjaya Praslin Resort",
       "location": "Côte d’Or Beach · Praslin, Seychelles",
       "destination": "Seychelles",
-      "price": "€1,779 for 2 adults · 7 nights · Breakfast included",
-      "description": "25 April–2 May 2027 · Deluxe Double or Twin Room · Anse Volbert Village. Late April and early May are among the best times to visit the Seychelles. Winds are often light in April, before the southeast trade winds pick up in May.",
+      "price": "€1,525 for 2 adults · 7 nights · Breakfast included · Non-refundable",
+      "description": "25 April–2 May 2027 · Standard Double or Twin Room (22 m²) · Anse Volbert Village. Late April and early May are among the best times to visit the Seychelles. Winds are often light in April, before the southeast trade winds pick up in May.",
       "priceDetails": [
         {
-          "lead": "€1,779 with breakfast.",
-          "detail": "Non-refundable. Booking.com lists flexible rescheduling."
+          "lead": "€1,525 · Semi-flexible + breakfast",
+          "detail": "Non-refundable. Flexible to reschedule if plans change. Pay the property before arrival."
         },
         {
-          "lead": "€2,079 with breakfast.",
-          "detail": "Free cancellation before 18 April 2027 (€300 more for the week)."
-        },
-        {
-          "lead": "€2,544 with breakfast and dinner.",
-          "detail": "Listed as semi-flexible. Confirm cancellation, rescheduling and payment terms before booking."
+          "lead": "€1,779 · Flexible + breakfast",
+          "detail": "Free cancellation before 18 April 2027. Pay the property before arrival."
         }
       ],
-      "priceNote": "Booking.com prices checked 14 December 2026. All three totals include taxes and fees. Both breakfast rates include one parking space and require payment to the property before arrival.",
+      "priceNote": "Booking.com prices checked 21 December 2026. Both totals include taxes, fees and one parking spot. Prices and availability may change.",
       "highlightsLabel": "From my visit to Praslin",
       "highlights": [
         "I visited Côte d’Or Beach on my trip to Praslin and would happily recommend it. It’s the reason this hotel caught my eye."
@@ -189,7 +185,7 @@
       "checkIn": "2027-04-25",
       "checkOut": "2027-05-02",
       "reviewStartOn": "2026-12-07",
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-21"
     },
     {
       "title": "Villa Park Sun Island Resort",
