@@ -237,7 +237,12 @@ const monthLabels = new Intl.DateTimeFormat("en-GB", {
   month: "long", year: "numeric", timeZone: "UTC",
 });
 const pageSize = 12;
+// This week's featured offer ends at midnight in Madrid on 28 December.
+const madridToday = new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Madrid" }).format(new Date());
+const weeklyFeaturedOfferIds = madridToday < "2026-12-28" ? ["berjaya-praslin-resort"] : [];
+
 const featuredOfferIds = [
+  ...weeklyFeaturedOfferIds,
   "vilamendhoo-island-resort-spa",
   "kantary-bay-hotel-phuket",
   "riu-jambo-zanzibar",
