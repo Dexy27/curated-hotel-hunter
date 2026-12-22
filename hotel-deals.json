@@ -191,15 +191,19 @@
       "title": "Villa Park Sun Island Resort",
       "location": "May Day week · Maldives",
       "destination": "Maldives",
-      "price": "€4,394 for 2 adults · 7 nights · Booking.com Genius rate",
+      "price": "€3,027 full board for 2 adults · 7 nights · Booking.com Genius rate",
       "description": "25 April–2 May 2027 · 73 m² Water Villa · Full board.",
       "priceDetails": [
         {
-          "lead": "Full board included.",
-          "detail": "Breakfast, lunch and dinner."
+          "lead": "Water Villa · €3,027 · Flexible + full board.",
+          "detail": "Breakfast, lunch and dinner included."
+        },
+        {
+          "lead": "Water Villa · €3,997 · Flexible + all-inclusive.",
+          "detail": "€970 more for two for the week."
         }
       ],
-      "priceNote": "Booking.com Genius rate checked 12 December 2026. Genius members-only rate; discounts may vary by account level. Taxes and fees included. Pay nothing until 16 April 2027. Free cancellation before 18 April 2027. Round-trip transfers cost extra. Previously quoted for two at US$840 by domestic flight and speedboat or US$1,140 by shared seaplane. Confirm transfer costs at checkout.",
+      "priceNote": "Booking.com Genius rates shown 22 December 2026. Members-only prices may vary by account level. Taxes and fees included. Free cancellation before 18 April 2027; pay nothing until 16 April 2027. Round-trip transfers cost extra. Previously quoted for two at US$840 by domestic flight and speedboat or US$1,140 by shared seaplane. Confirm transfer costs at checkout.",
       "highlights": [
         "Our first Maldives trip, and we were impressed!",
         "Seven nights in a sunset Water Villa. Gorgeous sunsets and well worth the money.",
@@ -212,8 +216,8 @@
       "checkIn": "2027-04-25",
       "checkOut": "2027-05-02",
       "cancellationCutoff": "2027-04-18",
-      "reviewStartOn": "2026-12-05",
-      "lastVerified": "2026-12-12",
+      "reviewStartOn": "2026-12-22",
+      "lastVerified": "2026-12-22",
       "highlightsLabel": "From our stay:",
       "photos": [
         {
@@ -273,7 +277,8 @@
         }
       ],
       "discoveryPage": "villa-park.html",
-      "bookingNote": "Genius members-only price — free Booking.com account required. Discounts may vary by Genius level."
+      "bookingNote": "Genius members-only price — free Booking.com account required. Discounts may vary by Genius level.",
+      "valueNote": "An exceptional find for a Maldives water villa. Full board for two comes to about €432 per night, before transfers."
     },
     {
       "title": "Iberostar Selection Zanzibar",
