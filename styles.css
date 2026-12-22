@@ -528,3 +528,18 @@
     padding: 20px;
   }
 }
+
+/* Show complete photographs at their natural proportions throughout the site. */
+main img {
+  aspect-ratio: auto !important;
+  object-fit: contain !important;
+  height: auto !important;
+  max-width: 100%;
+}
+main .deal-photo,
+main .home-hero-photo,
+main .featured-stay img,
+main .stay-gallery img,
+main .stay-feature img {
+  max-height: none !important;
+}
