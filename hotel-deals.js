@@ -242,6 +242,7 @@ const madridToday = new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Madrid"
 const weeklyFeaturedOfferIds = madridToday < "2026-12-28" ? ["berjaya-praslin-resort"] : [];
 
 const featuredOfferIds = [
+  "villa-park-sun-island-resort",
   ...weeklyFeaturedOfferIds,
   "vilamendhoo-island-resort-spa",
   "kantary-bay-hotel-phuket",
